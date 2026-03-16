@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Project File Generator</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+    <h1>📂 Project File Generator</h1>
+    <p>Paste your JSON or Text Tree structure below. The root folder will be detected automatically.</p>
+    {% if error %}
+        <p class="error">{{ error }}</p>
+    {% endif %}
+    <form method="POST">
+        <textarea name="structure" placeholder="Paste JSON or Text Tree here..." required></textarea>
+        <button type="submit">Generate ZIP</button>
+    </form>
+    <p class="note">After download, extract the ZIP to get your folder structure.</p>
+    <p class="note">
+  Reminder: Input must be a <strong>valid JSON</strong> or a <strong>text tree</strong> representing your project folder structure.
+</p>
+
+</div>
+</body>
+</html>
